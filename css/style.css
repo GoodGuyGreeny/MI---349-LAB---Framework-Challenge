@@ -1,0 +1,242 @@
+:root {
+  color-scheme: light;
+  --midnight: #0b111b;
+  --champagne: #c9a76b;
+  --ivory: #f5f1e8;
+  --slate: #202b39;
+  --muted: #a9b0ba;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--midnight);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.site-header,
+.site-footer {
+  background-color: var(--midnight);
+  color: var(--ivory);
+}
+
+.brand,
+.footer-brand {
+  color: var(--ivory);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.brand span,
+.footer-brand span {
+  color: var(--champagne);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.airport-label,
+.terminal-label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.airport-label {
+  color: var(--muted);
+}
+
+.terminal-label {
+  color: var(--ivory);
+  text-transform: uppercase;
+}
+
+.terminal-label span {
+  color: var(--champagne);
+}
+
+.welcome-section {
+  background-color: var(--midnight);
+  color: var(--ivory);
+  border-top: 1px solid rgb(245 241 232 / 12%);
+}
+
+.py-lg-6 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+.eyebrow {
+  color: var(--champagne);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.welcome-section h1 {
+  max-width: 720px;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.welcome-copy {
+  max-width: 560px;
+  color: #c1c6cd;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.departures-section {
+  background-color: var(--midnight);
+  color: var(--ivory);
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.data-note {
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+}
+
+.departure-table-wrap {
+  border: 1px solid #34404e;
+}
+
+.departure-table {
+  --bs-table-bg: var(--slate);
+  --bs-table-color: var(--ivory);
+  --bs-table-border-color: #3a4654;
+  --bs-table-hover-bg: var(--slate);
+  --bs-table-hover-color: var(--ivory);
+  min-width: 620px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.departure-table th {
+  background-color: #17212d;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  padding: 1rem 1.25rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.departure-table td {
+  padding: 1rem 1.25rem;
+}
+
+.flight-time {
+  color: var(--champagne) !important;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.destination-code {
+  color: var(--muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  margin-left: 0.3rem;
+}
+
+.flight-number {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.status-badge {
+  border-radius: 2px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.45rem 0.65rem;
+}
+
+.status-boarding {
+  background-color: #594728;
+  color: #f2d89e;
+}
+
+.status-ontime {
+  background-color: #254637;
+  color: #b6e0c3;
+}
+
+.status-delayed {
+  background-color: #59382f;
+  color: #f0c1ae;
+}
+
+.status-departed {
+  background-color: #394451;
+  color: #d3dae2;
+}
+
+.services-section {
+  background-color: var(--ivory);
+}
+
+.service-card {
+  background-color: transparent;
+  border: 1px solid #d8d0c0;
+  border-radius: 2px;
+}
+
+.service-number {
+  color: #8d7449;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.service-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.service-card .card-text {
+  color: #58616c;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.footer-brand {
+  font-size: 0.9rem;
+}
+
+.footer-brand span {
+  font-size: 0.85rem;
+}
+
+.footer-note {
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .brand {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .py-lg-6 {
+    padding-top: 3.5rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+}
